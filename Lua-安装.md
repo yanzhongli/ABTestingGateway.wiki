@@ -14,3 +14,6 @@ centos ：
 yum install readline-devel
 debian: 
 apt-get install libreadline-dev
+Mac OSX:
+brew search lua
+brew install lua
